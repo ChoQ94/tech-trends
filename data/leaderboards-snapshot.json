@@ -5,7 +5,7 @@
         "id": "openrouter-weekly-tokens",
         "name": "Tokens processed — week of 2026-12-21",
         "url": "https://openrouter.ai/rankings",
-        "updatedAt": "2026-12-30T12:41:25.174Z",
+        "updatedAt": "2026-12-31T12:34:32.211Z",
         "entries": [
           {
             "rank": 1,
@@ -64,8 +64,8 @@
         ]
       }
     ],
-    "upstreamUpdatedAt": "2026-12-30T12:41:25.174Z",
-    "capturedAt": "2026-12-30T13:00:14.350Z"
+    "upstreamUpdatedAt": "2026-12-31T12:34:32.211Z",
+    "capturedAt": "2026-12-31T13:20:07.219Z"
   },
   "arc-prize": {
     "boards": [
@@ -787,7 +787,7 @@
       }
     ],
     "upstreamUpdatedAt": "2026-12-21T20:57:53.115Z",
-    "capturedAt": "2026-12-30T13:00:14.350Z"
+    "capturedAt": "2026-12-31T13:20:07.219Z"
   },
   "epoch-eci": {
     "boards": [
@@ -795,7 +795,7 @@
         "id": "epoch-eci",
         "name": "Epoch Capabilities Index — top 25",
         "url": "https://epoch.ai/data/ai-benchmarking-dashboard",
-        "updatedAt": "2026-12-30T13:00:12.348Z",
+        "updatedAt": "2026-12-31T13:20:05.321Z",
         "entries": [
           {
             "rank": 1,
@@ -1051,7 +1051,7 @@
       }
     ],
     "upstreamUpdatedAt": null,
-    "capturedAt": "2026-12-30T13:00:14.350Z"
+    "capturedAt": "2026-12-31T13:20:07.219Z"
   },
   "design-arena": {
     "boards": [
@@ -1059,7 +1059,7 @@
         "id": "design-arena-website",
         "name": "Web Dev (non-agentic) — Website",
         "url": "https://www.designarena.ai/",
-        "updatedAt": "2026-12-30T12:08:11.921428+00:00",
+        "updatedAt": "2026-12-31T12:19:14.414808+00:00",
         "entries": [
           {
             "rank": 1,
@@ -1077,19 +1077,19 @@
             "rank": 3,
             "modelId": "meta/muse-wonder",
             "modelName": "Muse Wonder (max)",
-            "score": 1424
+            "score": 1425
           },
           {
             "rank": 4,
             "modelId": "meta/muse-ember-1.1",
             "modelName": "Muse Ember 1.1",
-            "score": 1418
+            "score": 1420
           },
           {
             "rank": 5,
             "modelId": "anthropic/claude-fable-5.2",
             "modelName": "Claude Fable 5.2",
-            "score": 1412
+            "score": 1413
           },
           {
             "rank": 6,
@@ -1117,14 +1117,14 @@
           },
           {
             "rank": 10,
-            "modelId": "openai/gpt-6-astra",
-            "modelName": "GPT-6 Astra (max)",
+            "modelId": "meta/muse-ember",
+            "modelName": "Muse Ember",
             "score": 1393
           },
           {
             "rank": 11,
-            "modelId": "meta/muse-ember",
-            "modelName": "Muse Ember",
+            "modelId": "openai/gpt-6-astra",
+            "modelName": "GPT-6 Astra (max)",
             "score": 1393
           },
           {
@@ -1159,26 +1159,26 @@
           },
           {
             "rank": 17,
-            "modelId": "google/gemini-4-neon",
-            "modelName": "Gemini 4 Neon",
-            "score": 1383
-          },
-          {
-            "rank": 18,
             "modelId": "openai/gpt-6.2-astra",
             "modelName": "GPT-6.2 Astra",
             "score": 1383
           },
           {
+            "rank": 18,
+            "modelId": "google/gemini-4-neon",
+            "modelName": "Gemini 4 Neon",
+            "score": 1383
+          },
+          {
             "rank": 19,
-            "modelId": "anthropic/claude-sonnet-5.6",
-            "modelName": "Claude Sonnet 5.6",
+            "modelId": null,
+            "modelName": "MiniMax-M4-Highspeed",
             "score": 1379
           },
           {
             "rank": 20,
-            "modelId": null,
-            "modelName": "MiniMax-M4-Highspeed",
+            "modelId": "anthropic/claude-sonnet-5.6",
+            "modelName": "Claude Sonnet 5.6",
             "score": 1378
           },
           {
@@ -1191,13 +1191,13 @@
             "rank": 22,
             "modelId": "qwen/qwen4-max",
             "modelName": "Qwen4-Max",
-            "score": 1374
+            "score": 1373
           },
           {
             "rank": 23,
-            "modelId": "openai/gpt-5.6-sol",
-            "modelName": "GPT-5.6 Sol (xhigh)",
-            "score": 1369
+            "modelId": "anthropic/claude-opus-5.6",
+            "modelName": "Claude Opus 5.6 (max)",
+            "score": 1370
           },
           {
             "rank": 24,
@@ -1207,15 +1207,15 @@
           },
           {
             "rank": 25,
-            "modelId": "google/gemini-helium",
-            "modelName": "Gemini Helium",
-            "score": 1368
+            "modelId": "openai/gpt-5.6-sol",
+            "modelName": "GPT-5.6 Sol (xhigh)",
+            "score": 1369
           },
           {
             "rank": 26,
-            "modelId": "anthropic/claude-opus-5.6",
-            "modelName": "Claude Opus 5.6 (max)",
-            "score": 1365
+            "modelId": "google/gemini-helium",
+            "modelName": "Gemini Helium",
+            "score": 1366
           },
           {
             "rank": 27,
@@ -1225,9 +1225,9 @@
           },
           {
             "rank": 28,
-            "modelId": "meta/muse-glimmer-1.5",
-            "modelName": "Muse Glimmer 1.5 (xhigh)",
-            "score": 1364
+            "modelId": "xiaomi/mimo-v2.6-pro",
+            "modelName": "MiMo-V2.6-Pro",
+            "score": 1363
           },
           {
             "rank": 29,
@@ -1237,26 +1237,26 @@
           },
           {
             "rank": 30,
-            "modelId": "xiaomi/mimo-v2.6-pro",
-            "modelName": "MiMo-V2.6-Pro",
-            "score": 1363
+            "modelId": "amazon/ergo-1.0",
+            "modelName": "Amazon Ergo",
+            "score": 1362
           },
           {
             "rank": 31,
-            "modelId": "amazon/ergo-1.0",
-            "modelName": "Amazon Ergo",
-            "score": 1361
-          },
-          {
-            "rank": 32,
             "modelId": "openai/gpt-6.1-sol",
             "modelName": "GPT-6.1 Sol",
             "score": 1361
           },
           {
-            "rank": 33,
+            "rank": 32,
             "modelId": "meta/muse-spark-1.2",
             "modelName": "Muse Spark 1.2",
+            "score": 1360
+          },
+          {
+            "rank": 33,
+            "modelId": "meta/muse-glimmer-1.5",
+            "modelName": "Muse Glimmer 1.5 (xhigh)",
             "score": 1359
           },
           {
@@ -1287,13 +1287,13 @@
             "rank": 38,
             "modelId": "google/gemini-4-hydrogen",
             "modelName": "Gemini 4 Hydrogen",
-            "score": 1354
+            "score": 1355
           },
           {
             "rank": 39,
             "modelId": "openai/gpt-5.6-sol",
             "modelName": "GPT-5.6 Sol (Medium)",
-            "score": 1352
+            "score": 1353
           },
           {
             "rank": 40,
@@ -1305,7 +1305,7 @@
             "rank": 41,
             "modelId": "stepfun/step-5",
             "modelName": "Step 5",
-            "score": 1345
+            "score": 1346
           },
           {
             "rank": 42,
@@ -1321,14 +1321,14 @@
           },
           {
             "rank": 44,
-            "modelId": "google/gemini-3.6-flash",
-            "modelName": "Gemini 3.6 Flash",
+            "modelId": "anthropic/claude-fable-5",
+            "modelName": "Claude Fable 5",
             "score": 1339
           },
           {
             "rank": 45,
-            "modelId": "google/gemini-3.8-flash",
-            "modelName": "Gemini 3.8 Flash",
+            "modelId": "google/gemini-3.6-flash",
+            "modelName": "Gemini 3.6 Flash",
             "score": 1339
           },
           {
@@ -1339,21 +1339,21 @@
           },
           {
             "rank": 47,
-            "modelId": "mistralai/mistral-5-nano",
-            "modelName": "Mistral 5 Nano",
-            "score": 1339
-          },
-          {
-            "rank": 48,
             "modelId": "inclusionai/ling-3.1-flash",
             "modelName": "Ling-3.1-flash",
             "score": 1339
           },
           {
+            "rank": 48,
+            "modelId": "mistralai/mistral-5-nano",
+            "modelName": "Mistral 5 Nano",
+            "score": 1339
+          },
+          {
             "rank": 49,
-            "modelId": "anthropic/claude-fable-5",
-            "modelName": "Claude Fable 5",
-            "score": 1338
+            "modelId": "google/gemini-3.8-flash",
+            "modelName": "Gemini 3.8 Flash",
+            "score": 1339
           },
           {
             "rank": 50,
@@ -1367,7 +1367,7 @@
         "id": "design-arena-fullstack",
         "name": "Web Dev (agentic) — Full-Stack",
         "url": "https://www.designarena.ai/",
-        "updatedAt": "2026-12-30T12:09:29.096528+00:00",
+        "updatedAt": "2026-12-31T12:23:23.654697+00:00",
         "entries": [
           {
             "rank": 1,
@@ -1385,7 +1385,7 @@
             "rank": 3,
             "modelId": "openai/gpt-6.2-astra",
             "modelName": "GPT-6.2 Astra (max)",
-            "score": 1437
+            "score": 1439
           },
           {
             "rank": 4,
@@ -1397,25 +1397,25 @@
             "rank": 5,
             "modelId": "anthropic/claude-sonnet-5.5",
             "modelName": "Claude Sonnet 5.5",
-            "score": 1418
+            "score": 1419
           },
           {
             "rank": 6,
-            "modelId": "z-ai/glm-5.3",
-            "modelName": "GLM-5.3",
-            "score": 1406
+            "modelId": null,
+            "modelName": "MiniMax-M4-Highspeed",
+            "score": 1408
           },
           {
             "rank": 7,
-            "modelId": null,
-            "modelName": "MiniMax-M4-Highspeed",
-            "score": 1406
+            "modelId": "z-ai/glm-5.3",
+            "modelName": "GLM-5.3",
+            "score": 1407
           },
           {
             "rank": 8,
             "modelId": "deepseek/deepseek-v4.1-flash-1214",
             "modelName": "DeepSeek-V4.1-Flash (1214)",
-            "score": 1404
+            "score": 1403
           },
           {
             "rank": 9,
@@ -1427,31 +1427,31 @@
             "rank": 10,
             "modelId": "minimax/minimax-m4",
             "modelName": "MiniMax-M4",
-            "score": 1400
+            "score": 1399
           },
           {
             "rank": 11,
-            "modelId": "openai/gpt-6.2-astra",
-            "modelName": "GPT-6.2 Astra",
-            "score": 1398
+            "modelId": "moonshotai/kimi-k3.1-pro",
+            "modelName": "Kimi K3.1 Pro",
+            "score": 1396
           },
           {
             "rank": 12,
-            "modelId": "moonshotai/kimi-k3.1-pro",
-            "modelName": "Kimi K3.1 Pro",
-            "score": 1397
+            "modelId": "openai/gpt-6.2-astra",
+            "modelName": "GPT-6.2 Astra",
+            "score": 1394
           },
           {
             "rank": 13,
             "modelId": "google/gemini-helium",
             "modelName": "Gemini Helium",
-            "score": 1389
+            "score": 1391
           },
           {
             "rank": 14,
             "modelId": null,
             "modelName": "Muse Wonder Full",
-            "score": 1386
+            "score": 1385
           },
           {
             "rank": 15,
@@ -1463,7 +1463,7 @@
             "rank": 16,
             "modelId": "qwen/qwen4-max",
             "modelName": "Qwen4-Max",
-            "score": 1380
+            "score": 1376
           },
           {
             "rank": 17,
@@ -1481,31 +1481,31 @@
             "rank": 19,
             "modelId": null,
             "modelName": "Hy4 Flash (Direct)",
-            "score": 1370
+            "score": 1365
           },
           {
             "rank": 20,
-            "modelId": "openai/gpt-6.2-sol",
-            "modelName": "GPT-6.2 Sol",
-            "score": 1366
+            "modelId": "tencent/hy4",
+            "modelName": "Hy4",
+            "score": 1362
           },
           {
             "rank": 21,
             "modelId": "google/gemini-4-carbon",
             "modelName": "Gemini 4 Carbon",
-            "score": 1365
+            "score": 1361
           },
           {
             "rank": 22,
-            "modelId": "moonshotai/kimi-k3",
-            "modelName": "Kimi K3",
-            "score": 1363
+            "modelId": "openai/gpt-6.2-sol",
+            "modelName": "GPT-6.2 Sol",
+            "score": 1361
           },
           {
             "rank": 23,
-            "modelId": "tencent/hy4",
-            "modelName": "Hy4",
-            "score": 1360
+            "modelId": "moonshotai/kimi-k3",
+            "modelName": "Kimi K3",
+            "score": 1361
           },
           {
             "rank": 24,
@@ -1517,37 +1517,37 @@
             "rank": 25,
             "modelId": null,
             "modelName": "Qwen3.8 Max",
-            "score": 1353
+            "score": 1352
           },
           {
             "rank": 26,
             "modelId": "anthropic/claude-opus-5",
             "modelName": "Claude Opus 5",
-            "score": 1350
+            "score": 1349
           },
           {
             "rank": 27,
-            "modelId": "google/gemini-4-hydrogen",
-            "modelName": "Gemini 4 Hydrogen",
-            "score": 1348
+            "modelId": "minimax/minimax-m3.1-flash",
+            "modelName": "MiniMax M3.1 Flash",
+            "score": 1347
           },
           {
             "rank": 28,
-            "modelId": "minimax/minimax-m3.1-flash",
-            "modelName": "MiniMax M3.1 Flash",
-            "score": 1348
+            "modelId": "google/gemini-4-hydrogen",
+            "modelName": "Gemini 4 Hydrogen",
+            "score": 1344
           },
           {
             "rank": 29,
             "modelId": "meta/muse-spark-1.3",
             "modelName": "Muse Spark 1.3 (xhigh)",
-            "score": 1340
+            "score": 1339
           },
           {
             "rank": 30,
             "modelId": "meta/muse-ember-1.1",
             "modelName": "Muse Ember 1.1",
-            "score": 1339
+            "score": 1338
           },
           {
             "rank": 31,
@@ -1557,117 +1557,117 @@
           },
           {
             "rank": 32,
-            "modelId": "anthropic/claude-fable-5",
-            "modelName": "Claude Fable 5",
-            "score": 1327
+            "modelId": null,
+            "modelName": "Qwen3.8 Max",
+            "score": 1326
           },
           {
             "rank": 33,
-            "modelId": "google/gemini-4-argon",
-            "modelName": "Gemini 4 Argon",
-            "score": 1315
+            "modelId": "anthropic/claude-fable-5",
+            "modelName": "Claude Fable 5",
+            "score": 1326
           },
           {
             "rank": 34,
-            "modelId": "openai/gpt-6.1-sol",
-            "modelName": "GPT-6.1 Sol",
-            "score": 1310
+            "modelId": "google/gemini-4-argon",
+            "modelName": "Gemini 4 Argon",
+            "score": 1314
           },
           {
             "rank": 35,
-            "modelId": "x-ai/grok-4.6",
-            "modelName": "Grok 4.6",
-            "score": 1310
+            "modelId": "openai/gpt-6.1-sol",
+            "modelName": "GPT-6.1 Sol",
+            "score": 1309
           },
           {
             "rank": 36,
+            "modelId": "x-ai/grok-4.6",
+            "modelName": "Grok 4.6",
+            "score": 1309
+          },
+          {
+            "rank": 37,
             "modelId": "meta/muse-wonder",
             "modelName": "Muse Wonder (max)",
             "score": 1302
           },
           {
-            "rank": 37,
+            "rank": 38,
             "modelId": "qwen/qwen4-35b-a3b",
             "modelName": "Qwen4-35B-A3B",
-            "score": 1302
-          },
-          {
-            "rank": 38,
-            "modelId": "anthropic/claude-opus-4.8",
-            "modelName": "Claude Opus 4.8",
-            "score": 1298
+            "score": 1300
           },
           {
             "rank": 39,
-            "modelId": "openai/gpt-5.6-sol",
-            "modelName": "GPT-5.6 Sol (xhigh)",
-            "score": 1298
+            "modelId": "anthropic/claude-opus-4.8",
+            "modelName": "Claude Opus 4.8",
+            "score": 1297
           },
           {
             "rank": 40,
-            "modelId": "anthropic/claude-sonnet-5",
-            "modelName": "Claude Sonnet 5",
-            "score": 1296
+            "modelId": "openai/gpt-5.6-sol",
+            "modelName": "GPT-5.6 Sol (xhigh)",
+            "score": 1297
           },
           {
             "rank": 41,
-            "modelId": "x-ai/grok-4.5",
-            "modelName": "Grok 4.5",
-            "score": 1294
+            "modelId": "anthropic/claude-sonnet-5",
+            "modelName": "Claude Sonnet 5",
+            "score": 1295
           },
           {
             "rank": 42,
-            "modelId": "z-ai/glm-5.2",
-            "modelName": "GLM 5.2",
-            "score": 1292
+            "modelId": "x-ai/grok-4.5",
+            "modelName": "Grok 4.5",
+            "score": 1293
           },
           {
             "rank": 43,
+            "modelId": "z-ai/glm-5.2",
+            "modelName": "GLM 5.2",
+            "score": 1291
+          },
+          {
+            "rank": 44,
             "modelId": "google/gemini-3.8-flash",
             "modelName": "Gemini 3.8 Flash",
             "score": 1282
           },
           {
-            "rank": 44,
+            "rank": 45,
             "modelId": "openai/gpt-6-sol",
             "modelName": "GPT-6 Sol",
             "score": 1274
           },
           {
-            "rank": 45,
+            "rank": 46,
             "modelId": null,
             "modelName": "Hy3",
-            "score": 1267
+            "score": 1266
           },
           {
-            "rank": 46,
+            "rank": 47,
             "modelId": "anthropic/claude-opus-4.6",
             "modelName": "Claude Opus 4.6",
             "score": 1265
           },
           {
-            "rank": 47,
+            "rank": 48,
             "modelId": "anthropic/claude-sonnet-4.6",
             "modelName": "Claude Sonnet 4.6",
-            "score": 1262
-          },
-          {
-            "rank": 48,
-            "modelId": "anthropic/claude-haiku-5.5",
-            "modelName": "Claude Haiku 5.5",
-            "score": 1259
+            "score": 1261
           },
           {
             "rank": 49,
-            "modelId": "minimax/minimax-m3",
-            "modelName": "MiniMax M3",
-            "score": 1255
+            "modelId": "anthropic/claude-haiku-5.5",
+            "modelName": "Claude Haiku 5.5",
+            "score": 1256
           },
           {
             "rank": 50,
-            "modelId": "google/gemini-3.7-flash",
-            "modelName": "Gemini 3.7 Flash",
-            "score": 1253
+            "modelId": "minimax/minimax-m3",
+            "modelName": "MiniMax M3",
+            "score": 1255
           }
         ]
       },
@@ -1675,13 +1675,13 @@
         "id": "design-arena-gamedev",
         "name": "Game Dev",
         "url": "https://www.designarena.ai/",
-        "updatedAt": "2026-12-30T12:08:57.756938+00:00",
+        "updatedAt": "2026-12-31T12:21:00.897949+00:00",
         "entries": [
           {
             "rank": 1,
             "modelId": "openai/gpt-6.3-astra",
             "modelName": "GPT-6.3 Astra (max)",
-            "score": 1617
+            "score": 1618
           },
           {
             "rank": 2,
@@ -1693,25 +1693,25 @@
             "rank": 3,
             "modelId": "anthropic/claude-fable-5.2",
             "modelName": "Claude Fable 5.2",
-            "score": 1480
+            "score": 1482
           },
           {
             "rank": 4,
             "modelId": "openai/gpt-6.2-astra",
             "modelName": "GPT-6.2 Astra",
-            "score": 1463
+            "score": 1462
           },
           {
             "rank": 5,
             "modelId": "openai/gpt-6-astra",
             "modelName": "GPT-6 Astra (max)",
-            "score": 1443
+            "score": 1442
           },
           {
             "rank": 6,
             "modelId": "anthropic/claude-sonnet-5.6",
             "modelName": "Claude Sonnet 5.6",
-            "score": 1426
+            "score": 1424
           },
           {
             "rank": 7,
@@ -1723,7 +1723,7 @@
             "rank": 8,
             "modelId": "openai/gpt-6.2-sol",
             "modelName": "GPT-6.2 Sol",
-            "score": 1409
+            "score": 1408
           },
           {
             "rank": 9,
@@ -1765,7 +1765,7 @@
             "rank": 15,
             "modelId": "google/gemini-4-carbon",
             "modelName": "Gemini 4 Carbon",
-            "score": 1367
+            "score": 1365
           },
           {
             "rank": 16,
@@ -1777,19 +1777,19 @@
             "rank": 17,
             "modelId": "openai/gpt-6.1-sol",
             "modelName": "GPT-6.1 Sol",
-            "score": 1358
+            "score": 1359
           },
           {
             "rank": 18,
-            "modelId": "meta/muse-ember-1.1",
-            "modelName": "Muse Ember 1.1",
-            "score": 1358
+            "modelId": "qwen/qwen4-max",
+            "modelName": "Qwen4-Max",
+            "score": 1354
           },
           {
             "rank": 19,
-            "modelId": "qwen/qwen4-max",
-            "modelName": "Qwen4-Max",
-            "score": 1355
+            "modelId": "meta/muse-ember-1.1",
+            "modelName": "Muse Ember 1.1",
+            "score": 1353
           },
           {
             "rank": 20,
@@ -1801,7 +1801,7 @@
             "rank": 21,
             "modelId": "mistralai/mistral-5-flash",
             "modelName": "Mistral 5 Flash",
-            "score": 1343
+            "score": 1344
           },
           {
             "rank": 22,
@@ -1825,13 +1825,13 @@
             "rank": 25,
             "modelId": "moonshotai/kimi-k3",
             "modelName": "Kimi K3",
-            "score": 1311
+            "score": 1310
           },
           {
             "rank": 26,
             "modelId": "deepseek/deepseek-v4.1-flash-1214",
             "modelName": "DeepSeek-V4.1-Flash (1214)",
-            "score": 1302
+            "score": 1301
           },
           {
             "rank": 27,
@@ -1859,51 +1859,51 @@
           },
           {
             "rank": 31,
+            "modelId": "openai/gpt-6.1-terra",
+            "modelName": "GPT-6.1 Terra",
+            "score": 1286
+          },
+          {
+            "rank": 32,
             "modelId": "mistralai/mistral-5-nano",
             "modelName": "Mistral 5 Nano",
             "score": 1286
           },
           {
-            "rank": 32,
-            "modelId": "openai/gpt-6.1-terra",
-            "modelName": "GPT-6.1 Terra",
+            "rank": 33,
+            "modelId": "moonshotai/kimi-k3.2-flash",
+            "modelName": "Kimi K3.2 Flash",
             "score": 1285
           },
           {
-            "rank": 33,
+            "rank": 34,
             "modelId": "meta/muse-ember",
             "modelName": "Muse Ember",
             "score": 1284
           },
           {
-            "rank": 34,
+            "rank": 35,
             "modelId": "meta/muse-spark-1.3",
             "modelName": "Muse Spark 1.3 (xhigh)",
             "score": 1283
           },
           {
-            "rank": 35,
+            "rank": 36,
             "modelId": "anthropic/claude-haiku-5.5",
             "modelName": "Claude Haiku 5.5",
-            "score": 1280
-          },
-          {
-            "rank": 36,
-            "modelId": "moonshotai/kimi-k3.2-flash",
-            "modelName": "Kimi K3.2 Flash",
-            "score": 1280
+            "score": 1281
           },
           {
             "rank": 37,
             "modelId": "minimax/minimax-m4",
             "modelName": "MiniMax-M4",
-            "score": 1278
+            "score": 1279
           },
           {
             "rank": 38,
             "modelId": "amazon/ergo-1.0",
             "modelName": "Amazon Ergo",
-            "score": 1278
+            "score": 1277
           },
           {
             "rank": 39,
@@ -1919,21 +1919,21 @@
           },
           {
             "rank": 41,
+            "modelId": null,
+            "modelName": "MiniMax-M4-Highspeed",
+            "score": 1269
+          },
+          {
+            "rank": 42,
             "modelId": "openai/gpt-6-sol",
             "modelName": "GPT-6 Sol",
             "score": 1268
           },
           {
-            "rank": 42,
-            "modelId": null,
-            "modelName": "MiniMax-M4-Highspeed",
-            "score": 1267
-          },
-          {
             "rank": 43,
             "modelId": "z-ai/glm-5.4",
             "modelName": "GLM-5.4",
-            "score": 1265
+            "score": 1266
           },
           {
             "rank": 44,
@@ -1943,21 +1943,21 @@
           },
           {
             "rank": 45,
-            "modelId": null,
-            "modelName": "Qwen3.8 Max",
-            "score": 1265
-          },
-          {
-            "rank": 46,
-            "modelId": "minimax/minimax-m3.1-flash",
-            "modelName": "MiniMax M3.1 Flash",
-            "score": 1265
-          },
-          {
-            "rank": 47,
             "modelId": "google/gemini-3.7-flash",
             "modelName": "Gemini 3.7 Flash",
             "score": 1264
+          },
+          {
+            "rank": 46,
+            "modelId": null,
+            "modelName": "Qwen3.8 Max",
+            "score": 1264
+          },
+          {
+            "rank": 47,
+            "modelId": "minimax/minimax-m3.1-flash",
+            "modelName": "MiniMax M3.1 Flash",
+            "score": 1263
           },
           {
             "rank": 48,
@@ -1980,8 +1980,8 @@
         ]
       }
     ],
-    "upstreamUpdatedAt": "2026-12-30T12:08:11.921Z",
-    "capturedAt": "2026-12-30T13:00:14.350Z"
+    "upstreamUpdatedAt": "2026-12-31T12:19:14.414Z",
+    "capturedAt": "2026-12-31T13:20:07.219Z"
   },
   "terminal-bench": {
     "boards": [
@@ -7001,6 +7001,6 @@
       }
     ],
     "upstreamUpdatedAt": "2026-07-09T18:04:14.000Z",
-    "capturedAt": "2026-12-30T13:00:14.350Z"
+    "capturedAt": "2026-12-31T13:20:07.219Z"
   }
 }
